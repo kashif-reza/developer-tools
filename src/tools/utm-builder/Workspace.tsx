@@ -1,11 +1,11 @@
-﻿import { useState } from "react";
+import { useState } from "react";
 
 import { buildUtmUrl } from "@/lib/release1-tools";
 
 
 
 export function UtmBuilderWorkspace() {
-  const [baseUrl, setBaseUrl] = useState("https://ijm.example/tools");
+  const [baseUrl, setBaseUrl] = useState("https://example.com/tools");
   const [utmSource, setUtmSource] = useState("newsletter");
   const [utmMedium, setUtmMedium] = useState("email");
   const [utmCampaign, setUtmCampaign] = useState("spring_launch");

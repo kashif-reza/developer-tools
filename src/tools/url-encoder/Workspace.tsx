@@ -66,7 +66,7 @@ function UrlEncoderTool() {
 
   const sampleText =
     direction === "encode"
-      ? "https://ijm.dev/tools?search=Merge PDF & Clean CSV#results"
+      ? "https://example.com/tools?search=Merge PDF & Clean CSV#results"
       : "https%3A%2F%2Fijm.dev%2Ftools%3Fsearch%3DMerge%20PDF%20%26%20Clean%20CSV%23results";
 
   return (

@@ -38,7 +38,7 @@ function CopyButton({ text, label = "Copy" }: { text: string; label?: string }) 
 // ============================================================================
 
 function HashGeneratorTool() {
-  const [input, setInput] = useState("IJM — 100% Local Browser Processing");
+  const [input, setInput] = useState("100% Local Browser Processing");
   const [hmacKey, setHmacKey] = useState("");
   const [uppercase, setUppercase] = useState(false);
   const [compareHash, setCompareHash] = useState("");

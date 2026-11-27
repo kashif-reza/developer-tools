@@ -1,16 +1,16 @@
-﻿import { useState } from "react";
+import { useState } from "react";
 
 import { generateMetaTagsHtml } from "@/lib/release1-tools";
 
 
 
 export function MetaTagGeneratorWorkspace() {
-  const [title, setTitle] = useState("IJM — Privacy-First Online Tools");
+  const [title, setTitle] = useState("Privacy-First Online Tools");
   const [description, setDescription] = useState(
     "Convert PDFs, clean CSV spreadsheets, generate invoices, and format code locally in your browser with zero file uploads.",
   );
-  const [canonicalUrl, setCanonicalUrl] = useState("https://ijm.example/");
-  const [siteName, setSiteName] = useState("IJM");
+  const [canonicalUrl, setCanonicalUrl] = useState("https://example.com/");
+  const [siteName, setSiteName] = useState("WebTools");
   const [ogType, setOgType] = useState<"website" | "article" | "product">("website");
   const [ogImageUrl, setOgImageUrl] = useState("");
   const [robotsIndex, setRobotsIndex] = useState(true);

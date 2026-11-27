@@ -40,7 +40,7 @@ function CopyButton({ text, label = "Copy" }: { text: string; label?: string }) 
 // ============================================================================
 
 const SAMPLE_CODE_BY_LANG: Record<CodeMinifierLanguage, string> = {
-  html: `<!-- Main Hero Section -->\n<section class="hero-card">\n  <h1>   IJM Workspace   </h1>\n  <p>Fast, private, and 100% browser-based.</p>\n</section>`,
+  html: `<!-- Main Hero Section -->\n<section class="hero-card">\n  <h1>   Web Workspace   </h1>\n  <p>Fast, private, and 100% browser-based.</p>\n</section>`,
   css: `/* Primary Card Styles */\n.hero-card {\n  display: flex;\n  flex-direction: column;\n  padding: 24px;\n  background-color: #ffffff;\n  border-radius: 16px;\n}`,
   javascript: `// Compute discount total\nfunction calculateTotal(price, discountRate) {\n  const savings = price * discountRate;\n  return price - savings;\n}`,
 };

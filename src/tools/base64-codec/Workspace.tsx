@@ -66,7 +66,7 @@ function Base64CodecTool() {
 
   const sampleValue =
     mode === "encode"
-      ? "IJM — Private browser-side utilities (100% local UTF-8 ✓)"
+      ? "Private browser-side utilities (100% local UTF-8 ✓)"
       : "SUpNIOKAlCBQcml2YXRlIGJyb3dzZXItc2lkZSB1dGlsaXRpZXMgKDEwMCUgbG9jYWwgVVRGLTgg4pyTKQ==";
 
   return (

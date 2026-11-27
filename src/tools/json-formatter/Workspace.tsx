@@ -55,7 +55,7 @@ function CopyButton({ text, label = "Copy" }: { text: string; label?: string }) 
 }
 
 const SAMPLE_JSON = `{
-  "platform": "IJM",
+  "platform": "WebTools",
   "privacyFirst": true,
   "categories": ["file-tools", "data-tools", "business-tools", "developer-tools", "student-tools"],
   "limits": {

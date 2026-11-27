@@ -1,4 +1,4 @@
-﻿import { useState } from "react";
+import { useState } from "react";
 
 import { testRegularExpression } from "@/lib/release1-tools";
 
@@ -12,7 +12,7 @@ export function RegexTesterWorkspace() {
   const [pattern, setPattern] = useState("([a-zA-Z0-9._%+-]+)@([a-zA-Z0-9.-]+\\.[a-zA-Z]{2,})");
   const [flags, setFlags] = useState("gi");
   const [testString, setTestString] = useState(
-    "Contact support@ijm.dev or engineering@ijm.org for assistance.",
+    "Contact support@example.com or engineering@example.com for assistance.",
   );
 
   const res = testRegularExpression(pattern, flags, testString);

@@ -1,4 +1,4 @@
-﻿import { Download } from "lucide-react";
+import { Download } from "lucide-react";
 
 import { useEffect, useState } from "react";
 
@@ -9,7 +9,7 @@ import { generateQrCodeAssets } from "@/lib/release1-tools";
 
 
 export function QrCodeGeneratorWorkspace() {
-  const [text, setText] = useState("https://ijm.example");
+  const [text, setText] = useState("https://example.com");
   const [size, setSize] = useState(280);
   const [ecc, setEcc] = useState<"L" | "M" | "Q" | "H">("M");
   const [svgString, setSvgString] = useState("");
